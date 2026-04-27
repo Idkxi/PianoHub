@@ -1,0 +1,18 @@
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\bin\Debug\net8.0-windows\Sounds\c.wav
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\bin\Debug\net8.0-windows\Virtual Piano.exe
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\bin\Debug\net8.0-windows\Virtual Piano.deps.json
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\bin\Debug\net8.0-windows\Virtual Piano.runtimeconfig.json
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\bin\Debug\net8.0-windows\Virtual Piano.dll
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\bin\Debug\net8.0-windows\Virtual Piano.pdb
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual_Piano.Form1.resources
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual_Piano.Properties.Resources.resources
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.csproj.GenerateResource.cache
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.AssemblyInfoInputs.cache
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.AssemblyInfo.cs
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.csproj.CoreCompileInputs.cache
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.dll
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\refint\Virtual Piano.dll
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.pdb
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\Virtual Piano.genruntimeconfig.cache
+C:\Users\Danica Kim\OneDrive\Documents\Custom Office Templates\ITEC102\Virtual Piano\Virtual Piano\obj\Debug\net8.0-windows\ref\Virtual Piano.dll
